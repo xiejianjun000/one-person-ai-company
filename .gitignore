@@ -1,0 +1,37 @@
+# 敏感文件
+.env
+.env.local
+*.env
+auth.json
+auth.lock
+
+# Hermes 运行时
+hermes-home/config.yaml
+hermes-home/auth.json
+hermes-home/auth.lock
+hermes-home/logs/
+hermes-home/sessions/
+hermes-home/cache/
+hermes-home/sandboxes/
+hermes-home/cron/
+hermes-home/scripts/
+hermes-home/workdir/
+hermes-home/bin/
+
+# Next.js
+.next/
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

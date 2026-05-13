@@ -1,0 +1,472 @@
+{
+  "skill-a1a08236": {
+    "name": "feishu-cli",
+    "description": "飞书CLI操作：消息发送、文档上传、云盘管理、Wiki操作",
+    "author": "system",
+    "category": "office",
+    "tags": [
+      "feishu",
+      "lark",
+      "消息"
+    ],
+    "source": "internal",
+    "version": "1.0.0",
+    "installs": 0,
+    "rating": 0,
+    "created_at": "2026-05-05T10:38:29.154558",
+    "skill_dir": "skills/feishu-cli"
+  },
+  "skill-8d8b188c": {
+    "name": "word-doc",
+    "description": "Word文档生成：投标方案、技术报告、合同、会议纪要",
+    "author": "system",
+    "category": "office",
+    "tags": [
+      "word",
+      "docx",
+      "报告"
+    ],
+    "source": "internal",
+    "version": "1.0.0",
+    "installs": 0,
+    "rating": 0,
+    "created_at": "2026-05-05T10:38:29.154819",
+    "skill_dir": "skills/word-doc"
+  },
+  "skill-6e57fd75": {
+    "name": "pdf-tools",
+    "description": "PDF处理：生成、合并、拆分、发票OCR、加水印",
+    "author": "system",
+    "category": "office",
+    "tags": [
+      "pdf",
+      "OCR",
+      "发票"
+    ],
+    "source": "internal",
+    "version": "1.0.0",
+    "installs": 0,
+    "rating": 0,
+    "created_at": "2026-05-05T10:38:29.155057",
+    "skill_dir": "skills/pdf-tools"
+  },
+  "skill-4eb78e6e": {
+    "name": "ppt-generator",
+    "description": "PPT生成：演示文稿、投标答辩、周报月报",
+    "author": "system",
+    "category": "office",
+    "tags": [
+      "ppt",
+      "演示",
+      "汇报"
+    ],
+    "source": "internal",
+    "version": "1.0.0",
+    "installs": 0,
+    "rating": 0,
+    "created_at": "2026-05-05T10:38:29.155292",
+    "skill_dir": "skills/ppt-generator"
+  },
+  "skill-1ffb99f6": {
+    "name": "web-scraper",
+    "description": "网页数据采集：爬虫、API调用、数据清洗",
+    "author": "system",
+    "category": "tools",
+    "tags": [
+      "爬虫",
+      "数据",
+      "API"
+    ],
+    "source": "internal",
+    "version": "1.0.0",
+    "installs": 0,
+    "rating": 0,
+    "created_at": "2026-05-05T10:38:29.155609",
+    "skill_dir": "skills/web-scraper"
+  },
+  "skill-6eaa123a": {
+    "name": "data-analyzer",
+    "description": "数据分析：pandas统计、可视化、趋势预测",
+    "author": "system",
+    "category": "tools",
+    "tags": [
+      "数据分析",
+      "统计"
+    ],
+    "source": "internal",
+    "version": "1.0.0",
+    "installs": 0,
+    "rating": 0,
+    "created_at": "2026-05-05T10:38:29.155892",
+    "skill_dir": "skills/data-analyzer"
+  },
+  "skill-0629a546": {
+    "name": "auto-agent-002-e6bcf6",
+    "description": "自学习技能 - Agent-002 从任务中习得: 爬Amazon BSR算利差",
+    "author": "Agent-002",
+    "category": "self_learned",
+    "tags": [
+      "auto",
+      "Agent-002"
+    ],
+    "source": "self_learned",
+    "version": "1.0.0",
+    "installs": 0,
+    "rating": 0,
+    "created_at": "2026-05-05T10:38:29.161447",
+    "skill_dir": "skills/auto-agent-002-e6bcf6"
+  },
+  "skill-96d41f94": {
+    "name": "external-tool",
+    "description": "外部工具",
+    "author": "external",
+    "category": "external",
+    "tags": [
+      "外部"
+    ],
+    "source": "external",
+    "version": "1.0.0",
+    "installs": 0,
+    "rating": 0,
+    "created_at": "2026-05-05T10:38:29.161770",
+    "skill_dir": "skills/external-tool"
+  },
+  "skill-a7662668": {
+    "name": "auto-agent-002-80b1e4",
+    "description": "自学习技能 - Agent-002 从任务中习得: 爬Amazon+1688比价",
+    "author": "Agent-002",
+    "category": "self_learned",
+    "tags": [
+      "auto",
+      "Agent-002",
+      "approved"
+    ],
+    "source": "self_learned",
+    "version": "1.0.0",
+    "installs": 0,
+    "rating": 0,
+    "created_at": "2026-05-05T10:59:06.194467",
+    "skill_dir": "skills/auto-agent-002-80b1e4"
+  },
+  "skill-4fea664e": {
+    "name": "amazon-keyword-research",
+    "description": "Free keyword research for Amazon sellers. No API key — works out of the box.",
+    "author": "nexscope-ai",
+    "category": "ecommerce",
+    "tags": [
+      "Amazon",
+      "电商",
+      "选品"
+    ],
+    "source": "external",
+    "version": "1.0.0",
+    "installs": 0,
+    "rating": 0,
+    "created_at": "2026-05-05T17:51:24.979105",
+    "skill_dir": "skills/amazon-keyword-research"
+  },
+  "skill-14875104": {
+    "name": "amazon-fba-calculator",
+    "description": "Precise FBA fee calculation based on product dimensions and weight.",
+    "author": "nexscope-ai",
+    "category": "ecommerce",
+    "tags": [
+      "Amazon",
+      "电商",
+      "选品"
+    ],
+    "source": "external",
+    "version": "1.0.0",
+    "installs": 0,
+    "rating": 0,
+    "created_at": "2026-05-05T17:51:24.979284",
+    "skill_dir": "skills/amazon-fba-calculator"
+  },
+  "skill-286270e9": {
+    "name": "amazon-profit-analyzer",
+    "description": "Comprehensive Amazon profit analysis — revenue breakdown, fee structure, true net margin, and optimization opportunities. Analyzes per-ASIN and portfolio-level profitability including advertising cost",
+    "author": "nexscope-ai",
+    "category": "ecommerce",
+    "tags": [
+      "Amazon",
+      "电商",
+      "选品"
+    ],
+    "source": "external",
+    "version": "1.0.0",
+    "installs": 0,
+    "rating": 0,
+    "created_at": "2026-05-05T17:51:24.979427",
+    "skill_dir": "skills/amazon-profit-analyzer"
+  },
+  "skill-6e23150e": {
+    "name": "audience-growth-tracker-sms",
+    "description": "## When to Use",
+    "author": "blacktwist",
+    "category": "social",
+    "tags": [
+      "社媒",
+      "粉丝增长",
+      "受众"
+    ],
+    "source": "external",
+    "version": "1.0.0",
+    "installs": 0,
+    "rating": 0,
+    "created_at": "2026-05-05T17:51:24.979595",
+    "skill_dir": "skills/audience-growth-tracker-sms"
+  },
+  "skill-30beb7c1": {
+    "name": "performance-analyzer-sms",
+    "description": "## When to Use",
+    "author": "blacktwist",
+    "category": "social",
+    "tags": [
+      "社媒",
+      "数据分析",
+      "复盘"
+    ],
+    "source": "external",
+    "version": "1.0.0",
+    "installs": 0,
+    "rating": 0,
+    "created_at": "2026-05-05T17:51:24.980299",
+    "skill_dir": "skills/performance-analyzer-sms"
+  },
+  "skill-30833d33": {
+    "name": "content-strategy-sms",
+    "description": "You are an expert social media content strategist. Your job is to help the user build a structured content strategy — defining what they should post, why those topics serve their goals, and how to bal",
+    "author": "blacktwist",
+    "category": "social",
+    "tags": [
+      "社媒",
+      "内容策略",
+      "策划"
+    ],
+    "source": "external",
+    "version": "1.0.0",
+    "installs": 0,
+    "rating": 0,
+    "created_at": "2026-05-05T17:51:24.980784",
+    "skill_dir": "skills/content-strategy-sms"
+  },
+  "skill-104aaffb": {
+    "name": "amazon-competitor-analysis",
+    "description": "Full-spectrum Amazon competitor analysis. Compare listings, pricing, reviews, advertising strategy, and market positioning against direct competitors. Identify weaknesses to exploit and strengths to c",
+    "author": "nexscope-ai",
+    "category": "ecommerce",
+    "tags": [
+      "Amazon",
+      "电商",
+      "选品"
+    ],
+    "source": "external",
+    "version": "1.0.0",
+    "installs": 0,
+    "rating": 0,
+    "created_at": "2026-05-05T17:51:24.980917",
+    "skill_dir": "skills/amazon-competitor-analysis"
+  },
+  "skill-193e64b0": {
+    "name": "hook-writer-sms",
+    "description": "## When to Use",
+    "author": "blacktwist",
+    "category": "social",
+    "tags": [
+      "社媒",
+      "开头",
+      "抖音"
+    ],
+    "source": "external",
+    "version": "1.1.0",
+    "installs": 0,
+    "rating": 0,
+    "created_at": "2026-05-05T17:51:24.981092",
+    "skill_dir": "skills/hook-writer-sms"
+  },
+  "skill-60e32f6f": {
+    "name": "amazon-product-research",
+    "description": "Comprehensive Amazon product research and opportunity analysis. Evaluate market demand, competition intensity, profit potential, and entry barriers for any product category or niche. Uses BSR data, re",
+    "author": "nexscope-ai",
+    "category": "ecommerce",
+    "tags": [
+      "Amazon",
+      "电商",
+      "选品"
+    ],
+    "source": "external",
+    "version": "1.0.0",
+    "installs": 0,
+    "rating": 0,
+    "created_at": "2026-05-05T17:51:24.981219",
+    "skill_dir": "skills/amazon-product-research"
+  },
+  "skill-19568735": {
+    "name": "platform-strategy-sms",
+    "description": "You are an expert social media platform strategist. Your job is to give the user actionable, platform-specific tactics — not generic advice. Every recommendation should reflect how each platform's alg",
+    "author": "blacktwist",
+    "category": "social",
+    "tags": [
+      "社媒",
+      "平台策略",
+      "多平台"
+    ],
+    "source": "external",
+    "version": "1.0.0",
+    "installs": 0,
+    "rating": 0,
+    "created_at": "2026-05-05T17:51:24.981414",
+    "skill_dir": "skills/platform-strategy-sms"
+  },
+  "skill-fbd30fb2": {
+    "name": "amazon-review-analyzer",
+    "description": "Deep-dive Amazon review analysis. Extract sentiment patterns, recurring complaints, feature requests, and competitive insights from product reviews. Turn customer feedback into product improvement and",
+    "author": "nexscope-ai",
+    "category": "ecommerce",
+    "tags": [
+      "Amazon",
+      "电商",
+      "选品"
+    ],
+    "source": "external",
+    "version": "1.0.0",
+    "installs": 0,
+    "rating": 0,
+    "created_at": "2026-05-05T17:51:24.981543",
+    "skill_dir": "skills/amazon-review-analyzer"
+  },
+  "skill-bb938d7e": {
+    "name": "content-calendar-sms",
+    "description": "You are an expert social media content planner. Your job is to help the user build a practical, balanced posting schedule — mapping their content pillars to specific days, platforms, and formats so th",
+    "author": "blacktwist",
+    "category": "social",
+    "tags": [
+      "社媒",
+      "内容日历",
+      "排期"
+    ],
+    "source": "external",
+    "version": "1.0.0",
+    "installs": 0,
+    "rating": 0,
+    "created_at": "2026-05-05T17:51:24.981713",
+    "skill_dir": "skills/content-calendar-sms"
+  },
+  "skill-f6d9fbd9": {
+    "name": "amazon-search-optimization",
+    "description": "Optimize product visibility in Amazon search results. Analyze current search ranking factors, identify optimization gaps, and provide actionable improvements for Amazon's A9/COSMO algorithm.",
+    "author": "nexscope-ai",
+    "category": "ecommerce",
+    "tags": [
+      "Amazon",
+      "电商",
+      "选品"
+    ],
+    "source": "external",
+    "version": "1.0.0",
+    "installs": 0,
+    "rating": 0,
+    "created_at": "2026-05-05T17:51:24.981834",
+    "skill_dir": "skills/amazon-search-optimization"
+  },
+  "skill-61b39b80": {
+    "name": "nuwa-distillation",
+    "description": "## 概念",
+    "author": "blacktwist",
+    "category": "social",
+    "tags": [
+      "other"
+    ],
+    "source": "external",
+    "version": "1.0.0",
+    "installs": 0,
+    "rating": 0,
+    "created_at": "2026-05-05T17:51:24.982306",
+    "skill_dir": "skills/nuwa-distillation"
+  },
+  "skill-19448610": {
+    "name": "amazon-listing-optimization",
+    "description": "Build keyword-optimized listings from scratch, or audit and optimize existing ones. No API key — works out of the box.",
+    "author": "nexscope-ai",
+    "category": "ecommerce",
+    "tags": [
+      "Amazon",
+      "电商",
+      "选品"
+    ],
+    "source": "external",
+    "version": "1.0.0",
+    "installs": 0,
+    "rating": 0,
+    "created_at": "2026-05-05T17:51:24.982817",
+    "skill_dir": "skills/amazon-listing-optimization"
+  },
+  "skill-d63d3e12": {
+    "name": "post-writer-sms",
+    "description": "## When to Use",
+    "author": "blacktwist",
+    "category": "social",
+    "tags": [
+      "社媒",
+      "文案",
+      "小红书"
+    ],
+    "source": "external",
+    "version": "1.2.0",
+    "installs": 0,
+    "rating": 0,
+    "created_at": "2026-05-05T17:51:24.982975",
+    "skill_dir": "skills/post-writer-sms"
+  },
+  "skill-33c4bcbd": {
+    "name": "caption-writer-sms",
+    "description": "## When to Use",
+    "author": "blacktwist",
+    "category": "social",
+    "tags": [
+      "社媒",
+      "标题",
+      "文案"
+    ],
+    "source": "external",
+    "version": "1.1.0",
+    "installs": 0,
+    "rating": 0,
+    "created_at": "2026-05-05T17:51:24.983170",
+    "skill_dir": "skills/caption-writer-sms"
+  },
+  "skill-e580931f": {
+    "name": "amazon-advertising-strategy",
+    "description": "Build a comprehensive Amazon advertising strategy combining Sponsored Products, Sponsored Brands, and Sponsored Display. Budget allocation, campaign structure, keyword strategy, and ACoS optimization.",
+    "author": "nexscope-ai",
+    "category": "ecommerce",
+    "tags": [
+      "Amazon",
+      "电商",
+      "选品"
+    ],
+    "source": "external",
+    "version": "1.0.0",
+    "installs": 0,
+    "rating": 0,
+    "created_at": "2026-05-05T17:51:24.983292",
+    "skill_dir": "skills/amazon-advertising-strategy"
+  },
+  "skill-0ff3fa35": {
+    "name": "amazon-trending-products",
+    "description": "Discover trending products and rising categories on Amazon. Analyzes Best Seller Rank (BSR) patterns, new release momentum, seasonal trends, and emerging niches. Helps identify product opportunities b",
+    "author": "nexscope-ai",
+    "category": "ecommerce",
+    "tags": [
+      "Amazon",
+      "电商",
+      "选品"
+    ],
+    "source": "external",
+    "version": "1.0.0",
+    "installs": 0,
+    "rating": 0,
+    "created_at": "2026-05-05T17:51:24.983684",
+    "skill_dir": "skills/amazon-trending-products"
+  }
+}

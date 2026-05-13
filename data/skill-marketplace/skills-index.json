@@ -1,0 +1,194 @@
+{
+  "schema": "1.0.0",
+  "source": "https://github.com/xiejianjun000/workbuddy-skills-plugins",
+  "total": 94,
+  "categories": {
+    "data-analysis": {
+      "zh": "数据分析",
+      "skills": [
+        "wechat-article-search",
+        "xlsx"
+      ]
+    },
+    "data": {
+      "zh": "数据处理",
+      "skills": [
+        "data-analysis-workflows",
+        "data-context-extractor",
+        "data-exploration",
+        "data-validation",
+        "data-visualization",
+        "interactive-dashboard-builder",
+        "sql-queries",
+        "statistical-analysis"
+      ]
+    },
+    "design-to-code": {
+      "zh": "设计转代码",
+      "skills": [
+        "accessibility-review",
+        "design-critique",
+        "design-handoff",
+        "design-system",
+        "design-to-code-workflows",
+        "research-synthesis",
+        "user-research",
+        "ux-copy"
+      ]
+    },
+    "document-skills": {
+      "zh": "文档技能",
+      "skills": [
+        "docx",
+        "pdf",
+        "pdfkit-py",
+        "pptx",
+        "xlsx"
+      ]
+    },
+    "equity-research": {
+      "zh": "股票研究",
+      "skills": [
+        "catalyst-calendar",
+        "earnings-analysis",
+        "earnings-preview",
+        "idea-generation",
+        "initiating-coverage",
+        "model-update",
+        "morning-note",
+        "sector-overview",
+        "thesis-tracker"
+      ]
+    },
+    "finance": {
+      "zh": "财务会计",
+      "skills": [
+        "audit-support",
+        "close-management",
+        "finance-workflows",
+        "financial-statements",
+        "journal-entry-prep",
+        "journal-entry",
+        "reconciliation",
+        "sox-testing",
+        "variance-analysis"
+      ]
+    },
+    "finance-data": {
+      "zh": "金融数据",
+      "skills": [
+        "neodata-financial-search"
+      ]
+    },
+    "financial-analysis": {
+      "zh": "财务分析",
+      "skills": [
+        "3-statements",
+        "check-deck",
+        "check-model",
+        "competitive-analysis",
+        "comps-analysis",
+        "dcf-model",
+        "lbo-model",
+        "ppt-template-creator",
+        "skill-creator"
+      ]
+    },
+    "investment-banking": {
+      "zh": "投资银行",
+      "skills": [
+        "buyer-list",
+        "cim-builder",
+        "datapack-builder",
+        "deal-tracker",
+        "merger-model",
+        "pitch-deck",
+        "process-letter",
+        "strip-profile",
+        "teaser"
+      ]
+    },
+    "private-equity": {
+      "zh": "私募股权",
+      "skills": [
+        "dd-checklist",
+        "dd-meeting-prep",
+        "deal-screening",
+        "deal-sourcing",
+        "ic-memo",
+        "portfolio-monitoring",
+        "returns-analysis",
+        "unit-economics",
+        "value-creation-plan"
+      ]
+    },
+    "product-management": {
+      "zh": "产品管理",
+      "skills": [
+        "competitive-analysis",
+        "feature-spec",
+        "metrics-tracking",
+        "product-brainstorming",
+        "product-management-workflows",
+        "roadmap-management",
+        "sprint-planning",
+        "stakeholder-comms",
+        "user-research-synthesis"
+      ]
+    },
+    "modern-webapp": {
+      "zh": "现代Web应用",
+      "skills": [
+        "agent-browser",
+        "lucide-icons",
+        "modern-web-app",
+        "ui-ux-pro-max"
+      ]
+    },
+    "wealth-management": {
+      "zh": "财富管理",
+      "skills": [
+        "client-report",
+        "client-review",
+        "tax-loss-harvesting"
+      ]
+    },
+    "internal-comms": {
+      "zh": "内部通讯",
+      "skills": [
+        "internal-comms"
+      ]
+    },
+    "executing-marketing-campaigns": {
+      "zh": "营销执行",
+      "skills": [
+        "executing-marketing-campaigns"
+      ]
+    },
+    "ppt-implement": {
+      "zh": "PPT实现",
+      "skills": [
+        "ppt-implement"
+      ]
+    },
+    "remotion-video-generator": {
+      "zh": "视频生成",
+      "skills": [
+        "bgm-library",
+        "environment-setup",
+        "lucide-icons",
+        "remotion-best-practices",
+        "scene-planner",
+        "video-generator"
+      ]
+    },
+    "webapp-testing": {
+      "zh": "Web测试",
+      "skills": []
+    },
+    "dockerfile-gen": {
+      "zh": "Docker生成",
+      "skills": []
+    }
+  }
+}
