@@ -21,9 +21,35 @@ def main():
         sys.stdout.flush()
         os._exit(1)
     signal.signal(signal.SIGALRM, timeout_handler)
-    signal.alarm(90)
+    signal.alarm(300)
     
     hermes_home = os.environ.get("HERMES_HOME", os.path.expanduser("~/.hermes"))
+    
+    # 读取 hermes-home/config.yaml 获取模型配置（模仿真实 hermes CLI 行为）
+    import yaml
+    config = {}
+    config_path = os.path.join(hermes_home, "config.yaml")
+    if os.path.exists(config_path):
+        try:
+            with open(config_path) as f:
+                config = yaml.safe_load(f) or {}
+        except Exception:
+            pass
+    
+    model_cfg = config.get("model", {})
+    model = os.environ.get("HERMES_MODEL") or model_cfg.get("default", "deepseek-v4-pro")
+    provider = os.environ.get("HERMES_PROVIDER") or model_cfg.get("provider", "deepseek")
+    max_turns = config.get("agent", {}).get("max_turns", 30)
+    
+    # base_url / api_key: 优先环境变量，其次 config，最后硬编码
+    base_url = os.environ.get("DEEPSEEK_BASE_URL") or os.environ.get("HERMES_BASE_URL", "")
+    api_key = os.environ.get("DEEPSEEK_API_KEY") or os.environ.get("HERMES_API_KEY", "")
+    
+    # 如果 config 里有 providers 配置，尝试提取 base_url
+    if not base_url:
+        providers = config.get("providers", {})
+        if provider in providers:
+            base_url = providers[provider].get("base_url", "")
     
     sys.path.insert(0, os.path.join(os.path.expanduser("~/.hermes"), "hermes-agent"))
     from run_agent import AIAgent, _set_approval_callback
@@ -32,11 +58,11 @@ def main():
     
     try:
         agent = AIAgent(
-            model=os.environ.get("HERMES_MODEL", "deepseek-v4-pro"),
-            provider=os.environ.get("HERMES_PROVIDER", "deepseek"),
-            base_url=os.environ.get("DEEPSEEK_BASE_URL", "https://api.deepseek.com/v1"),
-            api_key=os.environ.get("DEEPSEEK_API_KEY", ""),
-            max_iterations=5,
+            model=model,
+            provider=provider,
+            base_url=base_url or "https://api.deepseek.com/v1",
+            api_key=api_key,
+            max_iterations=max_turns,
             quiet_mode=True,
         )
     except Exception as e:

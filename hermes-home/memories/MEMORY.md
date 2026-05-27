@@ -1,0 +1,1 @@
+公司名：湖南广通众创环境科技有限公司。当前状态：空壳公司，零资金零产品。CEO小林，董事长未具名。工作目录：/Users/mac/workspace/one-person-ai-company/dashboard。Hermes home: ~/workspace/one-person-ai-company/hermes-home。Agents目录：/Users/mac/workspace/one-person-ai-company/hermes-home/agents。当前战略：A+B并行——AI工具站（产品）+ 内容IP矩阵（流量）。
